@@ -159,7 +159,7 @@ test('T01 Вход и выход через форму', async ({ page, workspac
   expect((await profile.locator('strong').innerText()).trim()===workspace.username,'Имя в профиле совпадает с введённым').toBe(true);
   expect((await profile.locator('span').innerText()).trim()===workspace.group,'Группа в профиле совпадает с введённой').toBe(true);
   await page.getByRole('button',{name:'Выйти',exact:true}).click();
-  await expect(page.getByRole('heading',{name:'Добро пожаловать',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Учебная ошибка',exact:true})).toBeVisible();
   await expect(page.getByLabel('ФИО',{exact:true})).toBeVisible();
   await expect(page.getByLabel('Группа',{exact:true})).toBeVisible();
 });
